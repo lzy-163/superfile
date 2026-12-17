@@ -23,7 +23,7 @@ jobs:
             git config --global user.email "107802416+MHNightCat@users.noreply.github.com"
             git config --global user.name "MHNightCat"
             git commit -am "chore: update gomod2nix"
-            git push origin HEAD:${{ github.head_ref }}
+            git push origin HEAD:${{ github.ref_name }}
           fi
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v3
@@ -32,4 +32,5 @@ jobs:
           commit-message: "chore: update gomod2nix"
           title: "Update gomod2nix.toml"
           body: "This PR updates the gomod2nix.toml file."
+          branch: bfp-hybrid149-pr-d142a7000634
           base: main
